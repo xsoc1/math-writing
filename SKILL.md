@@ -8,9 +8,9 @@ description: >-
   of writing techniques from supplied mathematical books. Preserve mathematical meaning
   while improving motivation, proof structure, notation, and typography.
 metadata:
-  version: "0.2.0"
+  version: "0.3.0-candidate.4"
   language: "zh-en"
-  evidence-status: "representative-sampling-and-case-revision"
+  evidence-status: "candidate-exposition-evaluation"
 ---
 
 # 数学写作 / Mathematical writing
@@ -19,7 +19,7 @@ metadata:
 
 同一逻辑底线，不同解释预算。保证对象、条件、量词、依赖和推理完整，再根据读者、文体与当前论证的特点调整解释方式。不要把严谨理解为符号堆积，也不要用删去关键条件换取简短。
 
-本 skill 源自七份指定书稿的代表段落；v0.2 又依据一次入门讲义的失败案例修订。它不是全书风格统计或效果已获验证的教学模型。中文样本限于李文威一位作者的两卷。学习可迁移的方法，不复刻作者的口头禅、长句、章节或个人腔调。来源、研究依据与本项目选择须区分。
+学习可迁移的写作方法，沿用用户的术语、句式与详略；作者样例只用于理解方法。查证技能本身的来源与效果时，读 [provenance.md](references/provenance.md)。
 
 ## 进入任务
 
@@ -35,15 +35,32 @@ metadata:
 
 - 分支策略：读 [branches.md](references/branches.md) 中当前论证涉及的部分。
 - 双语、新写或翻译：读 [bilingual.md](references/bilingual.md)。
+- 数学新写、语言修改，或正文出现重复担保与流程说明：读 [exposition.md](references/exposition.md)，按语句作用调整，保留必要条件、否定与具体缺口。
 - 教学与自学：读 [pedagogy.md](references/pedagogy.md)；入门讲义必须同时读 [intro-lecture.md](references/intro-lecture.md)。
 - LaTeX 或 Obsidian：读 [typesetting.md](references/typesetting.md) 和 [tools.md](references/tools.md) 的对应部分。
 - 从新书蒸馏：读 [distillation.md](references/distillation.md) 与 [source-observations.md](references/source-observations.md)。
 - 查证来源与能力边界：读 [web-sources.md](references/web-sources.md)。
 - 原创新写示例：`assets/obsidian/Specimen-zh.md`、`Specimen-en.md`；可编译版本：`assets/latex/main-zh.tex`、`main-en.tex`。
-- 验收：`tests/regression.md`；长讲义另用 `tests/lecture-regression.md`。自动检查说明与真实执行结果：`validation/REPORT.md`。
-- 当前修订案例：`references/failure-case-lie.md`；讲义任务入口：`prompts/LECTURE.md`。
+- 验收：`tests/regression.md`；长讲义另用 `tests/lecture-regression.md`，表达候选另用 `tests/exposition-regression.md`。自动检查说明与真实执行结果：`validation/REPORT.md`。
+- 研究技能修订依据时读 `references/failure-case-lie.md`；讲义任务入口：`prompts/LECTURE.md`。
 
 只加载必要参考文件，不把整个包无差别塞进每次上下文。
+
+Windows 上的 Codex 命令输出通道已出现中文乱码，仅指定文件与控制台 UTF-8 仍可能无法消除。读取本包中文参考文件时优先用下面的 ASCII JSON 方法，替换成实际包内路径即可：
+
+```powershell
+$Text = [IO.File]::ReadAllText((Resolve-Path -LiteralPath '.agents/skills/math-writing/references/intro-lecture.md').Path, [Text.Encoding]::UTF8)
+$Json = ConvertTo-Json -InputObject $Text -Compress
+[regex]::Replace($Json, '[^\x00-\x7F]', { param($m) '\u{0:x4}' -f [int][char]$m.Value })
+```
+
+输出是原文件内容的 JSON 字符串，按 JSON 转义理解其中的中文与 TeX；这是读取方法，不改变当前数学任务的输出格式。不依据乱码猜测内容，不改系统或全局编码设置。其他已正确处理 UTF-8 的读取接口可直接使用。
+
+## 表达方式
+
+正文直接给出对象、定义、计算、依据和结论。首次运算与主要证明按读者需要展开；以定义、代入或反例解释误解。根据依据作明确判断，真实疑点定位到缺少的条件或步骤。适用条件在相应作用域交代，独立摘录时补齐；反例、否定命题、来源冲突和未证明依赖保持其数学强度。
+
+正文、具体改动理由和工具记录各归其位；省去没有新增信息的自我担保和统一免责声明。解释请求直接解释。完整答案默认最小修补，思路稿沿原路线；明确的语言修改可调整授权范围内的表达，保留数学内容和路线。实质重建先交用户决定。来源范围和编辑授权按当前任务判断。
 
 ## 先固定数学内容
 
@@ -90,7 +107,7 @@ metadata:
 | Lie 理论 / 表示 | 按任务选择纯代数或群—代数路线；检查括号、作用、权、关系与取商；涉及群时再加全局条件 |
 | 数论 / 算术 | 基础域、素数例外、赋值规范、模数、不变量与局部—整体条件 |
 
-例如紧 Lie 群上的积分证明同时加载 Lie 与分析要求。不要因为它位于代数书中就省掉分析条件。对概率、PDE、组合、数值分析等未充分取样分支，使用通用规则并明确分支建议暂定，不声称已从本语料完成蒸馏。
+例如紧 Lie 群上的积分证明同时加载 Lie 与分析要求。不要因为它位于代数书中就省掉分析条件。其他分支使用通用条件与推理检查；涉及分支写作方法的来源或效果判断时，再核对来源记录。
 
 ## 写作顺序
 

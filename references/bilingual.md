@@ -24,6 +24,8 @@ A proof should read as connected prose, not as a sequence of formulas joined onl
 
 ## 原创新写对照
 
+具体判断、局部缺口与必要否定的完整对照见 [exposition.md](exposition.md)。中英文都以实际依据表达判断，不能把“可能正确但不能保证”作为通用结尾。真实不确定性写到对应步骤，保留它的含义；完整答案的语言修改保持原证明路线。
+
 **不充分的草稿：** “商上的映射自然定义且显然唯一。” / “The map on the quotient is natural and clearly unique.”
 
 **中文：** “若分解存在，它必须满足 \(\bar f(m+N)=f(m)\)。若 \(m+N=m'+N\)，则 \(m-m'\in N\subseteq\ker f\)，从而 \(f(m)=f(m')\)；因此该定义与代表元无关。又因商映射满射，这个分解至多有一个。”
