@@ -22,15 +22,19 @@ examples-output/main-en.pdf
 examples-output/main-zh.pdf
 examples-output/template-en.pdf
 examples-output/template-zh.pdf
+examples-output/分件交付/幂函数列的收敛.md
+examples-output/分件交付/幂函数列的收敛_交付说明.md
 prompts/EXTEND.md
 prompts/LECTURE.md
 prompts/START.md
 references/bilingual.md
 references/branches.md
 references/distillation.md
+references/exposition.md
 references/failure-case-lie.md
 references/intro-lecture.md
 references/pedagogy.md
+references/provenance.md
 references/source-observations.md
 references/tools.md
 references/typesetting.md
@@ -39,6 +43,7 @@ scripts/build.py
 scripts/check_env.py
 scripts/check_mathjax.cjs
 scripts/lint_math.py
+tests/exposition-regression.md
 tests/lecture-regression.md
 tests/regression.md
 tests/test_lint.py

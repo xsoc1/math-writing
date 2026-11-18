@@ -11,3 +11,5 @@
 candidate.2 的样章仍报告乱码。本机受控字节测试确认，Windows PowerShell 只设 `Get-Content -Encoding UTF8` 时，管道输出并不等于原 UTF-8 文本；在同一读取进程显式设控制台输出为 UTF-8 后逐字相等。candidate.3 补入此方法；它不改变任何全局编码设置。留出生成结果另行报告。
 
 candidate.3 的留出命令日志表明显式 UTF-8 仍未消除 Codex 输出通道中的乱码，不能把本机管道结果当成该通道已修复。candidate.4 增加 ASCII JSON 读取方法；本机往返验证逐字一致，实际 Codex 样章重测结果另存。candidate.4 不调整数学与表达规则；整套留出结果对应 candidate.3，不冒充 candidate.4 全量复跑。
+
+candidate.5 根据用户对讲义交付的反馈，明确区分数学条件、编校交接事项与空泛担保。具体写法见[正文与交付说明](../SKILL.md#正文与交付说明)。

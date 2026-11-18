@@ -32,7 +32,7 @@ A proof should read as connected prose, not as a sequence of formulas joined onl
 
 **English:** “Any factorization must satisfy \(\bar f(m+N)=f(m)\). If \(m+N=m'+N\), then \(m-m'\in N\subseteq\ker f\), so \(f(m)=f(m')\). Thus the definition is independent of the representative. The surjectivity of the quotient map gives uniqueness.”
 
-这是论证片段，不是完整定理：上下文仍需指定模、线性映射并核对线性。完整示例见样张，不能只把润色片段当成自足证明。
+要把这个片段用于完整的分解定理，先指明模及线性映射，再验证诱导映射的线性。完整示例见样张。
 
 ## 不能按词机械替换的术语
 

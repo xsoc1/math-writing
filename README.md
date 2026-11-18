@@ -1,18 +1,20 @@
-# math-writing v0.2
+# math-writing
 
-中英文数学写作 skill，支持 LaTeX 与 Obsidian Markdown。v0.2 在原有数学底线、双语规则和分支策略上，增加了独立入门讲义的专门模式。
+用 LaTeX 或 Obsidian Markdown 写中英文数学。当前候选版 `0.3.0-candidate.5` 把两类读者分开：读讲义的人在推导旁看到条件、依据和结论；接手校对的人在随稿的独立文件里看到要核对哪一项。有实质交接事项时，两份文件一起交付，见[正文与交付说明](SKILL.md#正文与交付说明)。
+
+示例：[幂函数列的收敛](examples-output/分件交付/幂函数列的收敛.md) · [供排印者使用的交付说明](examples-output/分件交付/幂函数列的收敛_交付说明.md)。
 
 ## 入口
 
 先读 `SKILL.md`。一般任务使用 `prompts/START.md`；重编入门讲义使用 `prompts/LECTURE.md`，并加载 `references/intro-lecture.md`。新增规则的依据和边界见 `references/failure-case-lie.md`，长讲义编辑回归案例见 `tests/lecture-regression.md`。
 
-向工作模型提供整个目录，不只粘贴主文件而丢失被引用的规范。目录名可使用 `math-writing`；主 skill 的 `name` 保持不变。原包的文件交付与此仓库的维护、部署检查分开记录，见 [本次更新记录](validation/DEPLOYMENT.md)。
+向工作模型提供整个目录，保留主文件引用的参考资料。目录名和技能名均为 `math-writing`。早期安装与发布经过见 [v0.2 部署记录](validation/DEPLOYMENT.md)。
 
-## 版本范围
+## 早期版本与来源
 
 v0.2 不要求所有文章都变长。研究型证明、参考笔记、教学讲义应采用不同解释程度。入门模式重点是定义和证明依赖闭合、新运算能够复现，以及根据先修知识和运算熟练度分别选择展开量。
 
-保留的 `assets/`、`examples-output/` 和原短样张是 v0.1 资源，没有因目录升级就被宣称为本轮新写。原有验证结果已移至 `validation/history-v0.1/`；本轮范围见 `validation/REPORT.md`。本包没有打包用户的原书或字体文件。
+原有模板、PDF 样张和短文来自 v0.1，验证记录在 `validation/history-v0.1/`；v0.2 报告见 `validation/REPORT.md`，表达候选的沿革见[来源记录](references/provenance.md)。本包不分发用户的原书或字体。
 
 原包说明提到的完整李代数讲义不在此仓库中；相关既往报告保留为供稿记录，本次没有重新核读或认证该讲义。
 
