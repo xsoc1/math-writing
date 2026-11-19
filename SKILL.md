@@ -8,7 +8,7 @@ description: >-
   of writing techniques from supplied mathematical books. Preserve mathematical meaning
   while improving motivation, proof structure, notation, and typography.
 metadata:
-  version: "0.3.0-candidate.5"
+  version: "0.3.0-candidate.6"
   language: "zh-en"
   evidence-status: "candidate-exposition-evaluation"
 ---
@@ -60,7 +60,9 @@ $Json = ConvertTo-Json -InputObject $Text -Compress
 
 正文直接给出对象、定义、计算、依据和结论。首次运算与主要证明按读者需要展开；以定义、代入或反例解释误解。根据依据作明确判断，真实疑点定位到缺少的条件或步骤。适用条件在相应作用域交代，独立摘录时补齐；反例、否定命题、来源冲突和未证明依赖保持其数学强度。
 
-解释请求直接解释。完整答案默认最小修补，思路稿沿原路线；明确的语言修改可调整授权范围内的表达，保留数学内容和路线。实质重建先交用户决定。
+**和用户交流时，默认用 ELI5（用简单的话先讲明白）。** 先给结论或核心直觉，再用常用词解释；需要时给一个小例子。用户要求深入时，展开定义、推导和关键理由。成文按指定读者、文体和详略写作；完整证明照常给出必要假设和推理。
+
+完整答案默认最小修补，思路稿沿原路线；明确的语言修改可调整授权范围内的表达，保留数学内容和路线。实质重建先交用户决定。
 
 ### 正文与交付说明
 
