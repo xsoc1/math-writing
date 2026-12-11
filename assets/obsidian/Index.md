@@ -4,7 +4,7 @@ cssclasses: [math-note]
 
 # 数学写作样张索引 / Specimen index
 
-中文：[[Specimen-zh]]。English: [[Specimen-en]]。
+历史样张（参考论证，体例以现行骨架为准）：[[Specimen-zh]] · [[Specimen-en]]。
 
 [[Specimen-zh#^thm-quotient-factorization|商模因子化]] · [[Specimen-zh#^thm-cone-differential|映射锥]] · [[Specimen-zh#^thm-cauchy-transfer|Cauchy估计]] · [[Specimen-zh#^thm-regular-level-tangent|正则水平集]] · [[Specimen-zh#^thm-conjugation-differential|共轭的微分]] · [[Specimen-zh#^thm-one-step-lifting|一步提升]]
 

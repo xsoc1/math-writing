@@ -9,25 +9,22 @@ status: draft
 
 # Topic
 
-State the specific question, relevant background, and conventions. Omit this paragraph when the context already supplies them.
+## 1. Main result
 
-> [!definition] Definition · Concept
+State the section's conclusion, the objects it concerns, and the assumptions.
+
+> [!definition] Definition 1.1 · Concept
 > Specify the objects, data, and conditions.
 
 ^def-main
 
-> [!theorem] Theorem · Result
+> [!theorem] Theorem 1.2 · Result
 > State all hypotheses and the conclusion.
 
 ^thm-main
 
-**Proof.** Give the complete argument. A short proof does not need artificial steps. Use separate display-math blocks for important formulas.
+**Proof.** Give the complete argument, linking to definitions where they are used (for example, “By [[#^def-main|Definition 1.1]]”). Number subsections that establish distinct results in a long proof. Use display math for important formulas.
 
-**Use or limitation.** Keep this paragraph only when it conveys something specific.
-
-> [!hint]- Optional hint
-> Address a genuine obstacle. Do not hide the main proof here.
-
-## Sources and connections
+## 2. Sources and connections
 
 Record the author, title, edition, chapter / section, printed page, and PDF page. Link only to notes that actually exist.
