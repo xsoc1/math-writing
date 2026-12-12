@@ -6,13 +6,28 @@
 
 解释、解题、讲义与校订分别按 [技能入口](../SKILL.md#表达方式) 选择输出。结构化任务沿用指定字段：正文讲数学，理由说明具体变化，状态使用既定字段；来源冲突或证明缺口要在受影响的论证处指出。
 
+## 算子构造
+
+先写选择顺序。例如对每个误差上界，先选同一个 $S$，再对每一对左右算子选相应的 $G$；证明中的 $S$ 就不能依赖这对输入。对参数、辅助空间和向量，写清是任取、按维数选还是须满足某个不等式。交代选定哪个参数后哪些权重不再随哪个量改变。
+
+左右空间从一开始分名，区分标量、向量和算子，零元有歧义时标所属空间。搬运时给出实际子空间、选定的线性等距同构和共轭算子的类型，直和的分量与作用空间对应。
+
+例如，设 Hilbert 空间 $M$ 是闭子空间 $K_{\mathrm L}$ 和 $K_{\mathrm R}$ 的正交直和，选定从 Hilbert 空间 $K$ 到左块的线性等距同构 $U_{\mathrm L}\colon K\to K_{\mathrm L}$。要把有界线性算子 $A\in\mathcal L(K)$ 延拓到 $M$，先定义左块算子
+
+$$
+A_{\mathrm L}=U_{\mathrm L}AU_{\mathrm L}^{-1}\colon K_{\mathrm L}\to K_{\mathrm L},\qquad
+A_{\mathrm L}u=U_{\mathrm L}A(U_{\mathrm L}^{-1}u).
+$$
+
+按 $M=K_{\mathrm L}\oplus K_{\mathrm R}$ 写坐标。令 $j\colon K\to M$，$j(x)=(U_{\mathrm L}x,0_{K_{\mathrm R}})$，并取 $E=A_{\mathrm L}\oplus0_{\mathcal L(K_{\mathrm R})}\colon M\to M$，$E(u,v)=(A_{\mathrm L}u,0_{K_{\mathrm R}})$。则 $Ej(x)=(U_{\mathrm L}Ax,0_{K_{\mathrm R}})=j(Ax)$，故 $E$ 沿 $j$ 延拓 $A$。若对 $B\in\mathcal L(M)$ 只知 $\|Bj-jA\|\le\varepsilon$，$\varepsilon>0$，则给出的是沿 $j$ 的逼近。
+
+推导中在使用处说明多项式为什么在某块恰为零，如何从基展开读出系数，剩余误差由什么一致控制。逐层嵌入时写出识别关系、并集或闭包所在的公共空间，证明完备化具有所用性质。把有限维估计传给极限时，沿嵌入比较同一空间中的量，给出收敛方式和误差趋零的依据。
+
 ## 原创对照
 
 函数与数：在迹零对角矩阵上定义 $\alpha_{12}(H)=h_1-h_2$。取 $H_0=\operatorname{diag}(1,-1,0)$，有 $\alpha_{12}(H_0)=2$，且 $[H_0,E_{12}]=2E_{12}$。代入同时说明函数、取值与矩阵向量。
 
 良定义性：设 $N\subseteq\ker f$，$f:M\to P$ 为模同态。若 $m+N=m'+N$，则 $m-m'\in N$，所以 $f(m)-f(m')=f(m-m')=0$。因此 $\bar f(m+N)=f(m)$ 与代表元无关。完整构造再完成线性、因子化和唯一性；不以“应补良定义性”代替证明。
-
-搬运与延拓：给出 Hilbert 空间的正交分解 $M=K_{\mathrm L}\oplus K_{\mathrm R}$ 和从 Hilbert 空间 $K$ 到左块的线性等距同构 $U_{\mathrm L}\colon K\to K_{\mathrm L}$。给定 $A\in\mathcal L(K)$，左块是 $A_{\mathrm L}=U_{\mathrm L}AU_{\mathrm L}^{-1}\in\mathcal L(K_{\mathrm L})$，作用为 $u\mapsto U_{\mathrm L}A(U_{\mathrm L}^{-1}u)$。令 $j\colon K\to M$，$j(x)=(U_{\mathrm L}x,0_{K_{\mathrm R}})$，则 $E=A_{\mathrm L}\oplus0_{\mathcal L(K_{\mathrm R})}$ 满足 $Ej=jA$。若对 $B\in\mathcal L(M)$ 只知 $\|Bj-jA\|\le\varepsilon$，则得到沿 $j$ 的逼近，尚未得到相等。
 
 真实否定：$f_n(x)=\sin(nx)/n$ 在 $\mathbb R$ 上一致收敛于零，但 $f_n'(0)=1$，而极限函数在零点的导数为零。这给出一致收敛下求导与取极限不交换的反例。
 

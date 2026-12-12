@@ -2,6 +2,18 @@
 
 默认最小组合：**已有 PDF 阅读工具 → 文本编辑器 → XeLaTeX / latexmk → PDF 查看器；Obsidian 使用核心 Markdown / MathJax。** 只有出现真实需求才加文献管理、图表导出或额外插件。不把工具数量当成质量。
 
+## 模板与读取
+
+新建文稿用 `assets/latex/template-zh.tex`、`template-en.tex` 或 `assets/obsidian/Note-zh.md`、`Note-en.md`。样张 `main-*.tex` 与 `Specimen-*.md` 只示范旧版论证。版面、长式、图或双格式转换按需查[排版规范](typesetting.md)相应节。
+
+Windows 读取 UTF-8 后仍显示乱码时，可仅在当前 PowerShell 会话中把文本转成 ASCII JSON 再按转义读取；不要猜测原文或更改全局设置。在技能根目录运行，例如：
+
+```powershell
+$Text = [IO.File]::ReadAllText((Resolve-Path -LiteralPath 'references/intro-lecture.md').Path, [Text.Encoding]::UTF8)
+$Json = ConvertTo-Json -InputObject $Text -Compress
+[regex]::Replace($Json, '[^\x00-\x7F]', { param($m) '\u{0:x4}' -f [int][char]$m.Value })
+```
+
 ## 1. 来源阅读模式
 
 先搜索定位章节、定义和证明，再连续读取有关范围；同时记录印刷页、PDF页、节号和版本。有图、扫描或公式不可信时看页面，不能靠乱码自动“修复数学”。保留原书约定与原命题状态。
@@ -30,7 +42,7 @@ latexmk -norc -xelatex -interaction=nonstopmode -halt-on-error -file-line-error 
 
 以主题笔记 / 数学单元为基本粒度。把先修、来源与“这条结果用于哪里”保留下来。稳定块链接用于跨笔记引用；标题和显示名称可修改而块 ID 尽量保持。不要在标题中放过长公式，因为检索、文件名与跨格式引用都会更难维护。
 
-把本包 `.obsidian/snippets/math-writing.css` 合并到目标 vault，启用后测试。不要替换用户整个 `.obsidian` 目录。CSS是视觉增强，移除它不能使数学内容消失。
+仅在用户要求配置样式时合并 `assets/obsidian/.obsidian/snippets/math-writing.css`，启用后测试，不替换用户整个 `.obsidian` 目录。CSS 是视觉增强，移除它不能使数学内容消失。
 
 ## 4. 文献管理模式（可选）
 

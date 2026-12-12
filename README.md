@@ -1,14 +1,14 @@
 # math-writing
 
-用 LaTeX 或 Obsidian Markdown 写中英文数学。当前候选版 `0.3.0-candidate.8` 让读者先看见本节要证的结论，再沿编号定义和引理核对证明；构造交代算子的作用空间和参数依赖，校订按请求区分局部修改与全文排查。PDF 与 Obsidian 都在实际用到结论的地方提供可核对的跳转。和用户对话默认先用简单的话讲明白。有实质交接事项时随稿另附[交付说明](SKILL.md#正文与交付说明)。
+用 `$math-writing` 写、改、翻译或审阅中英文数学。当前候选版 `0.3.0-candidate.9` 以[技能入口](SKILL.md)处理日常问答与局部校订。讲义、算子构造、翻译及 PDF 和 Obsidian 引用各按需读对应章节。有实质交接事项时随稿另附[交付说明](SKILL.md#正文与交付说明)。
 
 示例：[幂函数列的收敛](examples-output/分件交付/幂函数列的收敛.md) · [供排印者使用的交付说明](examples-output/分件交付/幂函数列的收敛_交付说明.md)。
 
 ## 入口
 
-先读 `SKILL.md`。一般任务使用 `prompts/START.md`；重编入门讲义使用 `prompts/LECTURE.md`，并加载 `references/intro-lecture.md`。新增规则的依据和边界见 `references/failure-case-lie.md`，长讲义编辑回归案例见 `tests/lecture-regression.md`。
+直接说需求即可，例如：“`$math-writing` 只看这段推导能否推出一致收敛，保留原稿。”也可选用[通用任务](prompts/START.md)、[重编讲义](prompts/LECTURE.md)或[从新书提炼写法](prompts/EXTEND.md)的示例提示。
 
-向工作模型提供整个目录，保留主文件引用的参考资料。目录名和技能名均为 `math-writing`。早期安装与发布经过见 [v0.2 部署记录](validation/DEPLOYMENT.md)。
+完整目录用于安装，无需把所有参考资料贴进对话。早期安装与发布经过见 [v0.2 部署记录](validation/DEPLOYMENT.md)。
 
 ## 早期版本与来源
 
@@ -31,6 +31,6 @@ v0.2 不要求所有文章都变长。研究型证明、参考笔记、教学讲
 	python scripts/lint_math.py assets/obsidian/Specimen-zh.md assets/obsidian/Specimen-en.md assets/latex/main-zh.tex assets/latex/main-en.tex
 ```
 
-12 项脚本测试与 13 项长讲义编辑案例不是同一项验证。后者要求实际检查正文，不能因为案例文件齐全就称为通过。历史 PDF、MathJax 和讲义报告不替代本机重跑，不替代学生理解实验。
+12 项脚本测试检查有限语法。评估技能时，另用[数学语义](tests/regression.md)、[表达与修订](tests/exposition-regression.md)和 [13 项讲义案例](tests/lecture-regression.md)核读实际输出。
 
 本仓库未另行指定开放源代码许可证；公开可读不代表此次维护代作者授予新的许可。

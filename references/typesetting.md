@@ -57,7 +57,7 @@ TikZ-cd 适合交换图；Mermaid 可用于阅读依赖或流程，不把其一�
 
 ## 5. Obsidian：以阅读为主，不把全文做成卡片墙
 
-使用核心 Markdown + MathJax + 内部链接，不要求社区插件。每个笔记的 YAML 可以包括 `language`、`branch`、`prerequisites`、`sources`、`status` 和 `cssclasses`，按需删减。状态如 draft / reviewed 是作者工作状态，不意味着形式化证明完成。
+使用核心 Markdown、MathJax 和内部链接。笔记独立打开即可读，不用整篇 LaTeX 文档命令、专属环境、跨笔记宏或自动编号。复杂图附 SVG/PDF 和源码，正文说明关键关系。YAML 的 `language`、`branch`、`prerequisites`、`sources`、`status` 和 `cssclasses` 按需选用。
 
 CSS 只作用于 `math-note`，采用主题已有前景色和背景色，兼顾亮 / 暗主题。建议屏幕字体18px左右、行高约1.7、正文最大宽度约46rem；这些只是起点，跟随屏幕与阅读偏好调整。显示公式可以横向滚动，不能裁掉右侧；小屏不强制固定宽度。
 
