@@ -8,7 +8,7 @@ description: >-
   of writing techniques from supplied mathematical books. Preserve mathematical meaning
   while improving motivation, proof structure, notation, and typography.
 metadata:
-  version: "0.3.0-candidate.7"
+  version: "0.3.0-candidate.8"
   language: "zh-en"
   evidence-status: "candidate-exposition-evaluation"
 ---
@@ -126,6 +126,8 @@ $Json = ConvertTo-Json -InputObject $Text -Compress
 ## 输出适配
 
 LaTeX 使用匹配字体、语义定理环境、标签及引用，优先沿用用户或期刊模板。独立展示公式不用 `$$`；长式按数学结构断行，不能缩成小字来回避溢出。
+
+交付 PDF 时，书签层级跟随正文编号和小标题；关键引用像 Obsidian 块链接一样放在使用处，直达所引用的陈述或公式。按[PDF 书签与交叉链接](references/typesetting.md#pdf-书签与交叉链接)核对编译成品。
 
 Obsidian 用编号标题、独立编号定义块及原生标题或块链接；“由引理 1”在使用处直达引理陈述，详见[数学引用的超链接](references/typesetting.md#数学引用的超链接)。行内公式用 `$...$`，独立公式用 `$$...$$`，清掉连续大段空行。正文不放完整 LaTeX 文档命令或专属环境，不依赖别篇笔记初始化宏或自动编号。复杂图附 SVG/PDF 与源码，并写明图中的关键关系。
 
