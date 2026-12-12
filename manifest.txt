@@ -36,6 +36,7 @@ references/intro-lecture.md
 references/pedagogy.md
 references/provenance.md
 references/source-observations.md
+references/structured-notes.md
 references/tools.md
 references/typesetting.md
 references/web-sources.md

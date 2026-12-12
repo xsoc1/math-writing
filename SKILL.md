@@ -1,8 +1,8 @@
 ---
 name: math-writing
-description: Write, edit, translate or review Chinese and English math proofs, lectures and notes (chat, LaTeX/PDF, Obsidian); distill writing techniques from math texts.
+description: Write, edit, translate or review Chinese and English math proofs, lectures and notes (chat, LaTeX/PDF, Obsidian); create structured notes only on explicit request; distill math writing techniques.
 metadata:
-  version: "0.3.0-candidate.9"
+  version: "0.3.0-candidate.10"
   language: "zh-en"
   evidence-status: "candidate-exposition-evaluation"
 ---
@@ -15,6 +15,7 @@ metadata:
 
 - **解释**先用常用词讲清结论或直觉，追问再深入。**解题**先给能写在纸上的标准解答，再解析关键一步。用户已有做法，先看决定成败的那一步，沿原路线处理。只要证明就只写证明。
 - **审阅**指出具体位置、理由及影响，不代改。**修订**只动指定范围和直接依赖；全文排查才通查同类问题并在授权内统一修正。排版润色保留内容，同路简化只删重复；换证法或改变假设、结论须另获同意。
+- **仅当用户明确要求制作或续编「结构化笔记」**（如“把定义、定理各自成篇并互链”）时读[结构化笔记](references/structured-notes.md)。普通笔记、讲义、整理目录或局部修订不自动分篇。
 - **写讲义、编自学材料或补跳步**时读[入门讲义](references/intro-lecture.md)，区分先修与运算熟练度，展开难点。常规知识点用一个代表例，不透露相邻自测题答案。
 - **翻译**按[双语约定](references/bilingual.md)重组句子，逐项核对数学含义与证据状态。
 
