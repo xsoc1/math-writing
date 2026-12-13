@@ -1,6 +1,6 @@
 # math-writing
 
-用 `$math-writing` 写、改、翻译或审阅中英文数学。当前候选版 `0.3.0-candidate.10` 以[技能入口](SKILL.md)处理日常问答与局部校订。讲义、算子构造、翻译及 PDF 和 Obsidian 引用各按需读对应章节。有实质交接事项时随稿另附[交付说明](SKILL.md#正文与交付说明)。
+用 `$math-writing` 解题、写作、修订、翻译或审阅中英文数学。当前候选版 `0.3.0-candidate.11` 在[技能入口](SKILL.md)统一所有任务的数学语言要求，短答与长篇只在详略和形式上有别。讲义、算子构造、翻译及 PDF 和 Obsidian 引用各按需读对应章节。有实质交接事项时随稿另附[交付说明](SKILL.md#正文与交付说明)。
 
 示例：[幂函数列的收敛](examples-output/分件交付/幂函数列的收敛.md) · [供排印者使用的交付说明](examples-output/分件交付/幂函数列的收敛_交付说明.md)。
 
@@ -8,7 +8,7 @@
 
 直接说需求即可，例如：“`$math-writing` 只看这段推导能否推出一致收敛，保留原稿。”也可选用[通用任务](prompts/START.md)、[重编讲义](prompts/LECTURE.md)或[从新书提炼写法](prompts/EXTEND.md)的示例提示。
 
-要按概念查阅时，可以说：“`$math-writing` 把这一章做成[结构化笔记](references/structured-notes.md)，保留原讲义。”只有明确要求这种分篇形式，才按定义、定理分别成篇，在证明与依据之间双向链接。“整理成一篇 Obsidian 讲义”仍交付一篇。
+要按概念查阅时，可以说：“`$math-writing` 把这一章做成[结构化笔记](references/structured-notes.md)，保留原讲义。”只有明确要求这种分篇形式，才按定义、定理分别成篇，在证明与依据之间双向链接。“整理成一篇 Obsidian 讲义”仍交付一篇。数学知识图谱只收结构化条目，讲义从完整仓库图谱查阅。
 
 完整目录用于安装，无需把所有参考资料贴进对话。早期安装与发布经过见 [v0.2 部署记录](validation/DEPLOYMENT.md)。
 

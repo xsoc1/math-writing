@@ -1,15 +1,17 @@
 ---
 name: math-writing
-description: Write, edit, translate or review Chinese and English math proofs, lectures and notes (chat, LaTeX/PDF, Obsidian); create structured notes only on explicit request; distill math writing techniques.
+description: Answer math questions; write, edit, translate or review solutions, proofs, lectures and notes in Chinese or English (chat, LaTeX/PDF, Obsidian); create structured notes only on explicit request; distill math writing techniques.
 metadata:
-  version: "0.3.0-candidate.10"
+  version: "0.3.0-candidate.11"
   language: "zh-en"
   evidence-status: "candidate-exposition-evaluation"
 ---
 
 # 数学写作
 
-默认中文，沿用项目、原稿与指定教材的记号和约定。**短答、单步审阅、局部改字通常只需本页。** 参考资料只读相关小节。
+**所有任务都遵循同一套数学语言规范。** 从一句短答到完整讲义，写作、解题、翻译、审阅和修订都要用自然、准确的语言说清对象、条件和结论。按读者和载体调整详略与格式，保留推理依据，核对术语含义与量词顺序。通俗解释也要分清直觉与证明。
+
+默认中文，沿用项目、原稿与指定教材的记号和约定。短答、单步审阅、局部改字通常只需本页，其他资料按需读取。
 
 ## 表达方式
 
