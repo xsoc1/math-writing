@@ -2,7 +2,7 @@
 name: math-writing
 description: Answer math questions; write, edit, translate or review solutions, proofs, lectures and notes in Chinese or English (chat, LaTeX/PDF, Obsidian); create structured notes only on explicit request; distill math writing techniques.
 metadata:
-  version: "0.3.0-candidate.11"
+  version: "0.3.0-candidate.12"
   language: "zh-en"
   evidence-status: "candidate-exposition-evaluation"
 ---
