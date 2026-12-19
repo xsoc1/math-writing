@@ -1,8 +1,8 @@
 ---
 name: math-writing
-description: Answer math questions; write, edit, translate or review solutions, proofs, lectures and notes in Chinese or English (chat, LaTeX/PDF, Obsidian); create structured notes only on explicit request; distill math writing techniques.
+description: Answer math questions; write, edit, translate or review solutions, proofs, research results, surveys, lectures and notes in Chinese or English (chat, LaTeX/PDF, Obsidian); create structured notes only on explicit request; distill math writing techniques.
 metadata:
-  version: "0.3.0-candidate.12"
+  version: "0.3.0-candidate.13"
   language: "zh-en"
   evidence-status: "candidate-exposition-evaluation"
 ---
@@ -30,6 +30,10 @@ metadata:
 定记号前查全文重名，初现写明对象与所属空间。映射给出定义域、陪域和作用公式。构造先定目标性质，再按量词顺序说明选择依据、依赖和一致性，证明存在及良定义。关键等式、估计、换序和取极限写到可核对；精简重复计算，保留条件。
 
 搬运算子、取直和或构造极限空间时读[算子构造](references/exposition.md#算子构造)，写明识别映射与误差，沿嵌入精确相等才称延拓。特殊约定查[对应分支](references/branches.md)。引用外部定理核实版本与定理号或页节，能定位就附链接，就地说明假设怎样满足。
+
+## 研究规范
+
+写作、修订或审阅**研究成果和综述**时，按需查[研究规范与例稿](references/research-standards.md)。先完整陈述命题，再依次论证；区分直接前提、计算用途与尚缺步骤。复核只覆盖相应版本和范围，外引与公理附原文依据。探索中的猜想、短答和课程作业不套用研究交付流程；只审阅时不改稿。
 
 ## 成稿与复核
 

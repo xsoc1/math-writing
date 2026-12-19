@@ -35,6 +35,7 @@ references/failure-case-lie.md
 references/intro-lecture.md
 references/pedagogy.md
 references/provenance.md
+references/research-standards.md
 references/source-observations.md
 references/structured-notes.md
 references/tools.md
