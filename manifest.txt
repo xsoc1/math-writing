@@ -45,10 +45,12 @@ scripts/build.py
 scripts/check_env.py
 scripts/check_mathjax.cjs
 scripts/lint_math.py
+scripts/read_section.py
 tests/exposition-regression.md
 tests/lecture-regression.md
 tests/regression.md
 tests/test_lint.py
+tests/test_section.py
 validation/REPORT.md
 validation/DEPLOYMENT.md
 validation/history-v0.1/REPORT.md

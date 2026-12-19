@@ -1,6 +1,6 @@
 # math-writing
 
-用 `$math-writing` 解题、写作、修订、翻译或审阅中英文数学。当前候选版 `0.3.0-candidate.13` 在[技能入口](SKILL.md)统一所有任务的数学语言要求，短答与长篇只在详略和形式上有别。讲义、算子构造、翻译及 PDF 和 Obsidian 引用各按需读对应章节。有实质交接事项时随稿另附[交付说明](SKILL.md#正文与交付说明)。
+用 `$math-writing` 解题、写作、修订、翻译或审阅中英文数学。候选版 `0.3.0-candidate.14` 的[技能入口](SKILL.md)统一所有任务的数学语言要求。简答和局部改字通常只需入口；研究稿、讲义、翻译及排版再选相应小节。需要交接时随稿另附[交付说明](SKILL.md#正文与交付说明)。
 
 示例：[幂函数列的收敛](examples-output/分件交付/幂函数列的收敛.md) · [供排印者使用的交付说明](examples-output/分件交付/幂函数列的收敛_交付说明.md)。
 
@@ -11,6 +11,18 @@
 要按概念查阅时，可以说：“`$math-writing` 把这一章做成[结构化笔记](references/structured-notes.md)，保留原讲义。”只有明确要求这种分篇形式，才按定义、定理分别成篇。制作或续编时主动查其他课程，只在确有数学依赖的地方双向链接。“整理成一篇 Obsidian 讲义”仍交付一篇。数学知识图谱只收结构化条目，讲义从完整仓库图谱查阅。
 
 完整目录用于安装，无需把所有参考资料贴进对话。早期安装与发布经过见 [v0.2 部署记录](validation/DEPLOYMENT.md)。
+
+## 只读取用得上的一节
+
+其他工作流可以直接引用对应标题。需要把一节取成文本时，在技能根目录运行下面任意一条命令：
+
+```sh
+python scripts/read_section.py "references/research-standards.md#复核与引文附录"
+python scripts/read_section.py "references/structured-notes.md#阅读站归类"
+python scripts/read_section.py "references/typesetting.md#数学引用的超链接"
+```
+
+输出保留该节的原文、例子和下级标题，到下一处同级或上级标题为止。标题缺失或重复时会报错。选取一个小节不会自动启用其余流程，也不改变审阅、改稿或发布权限。
 
 ## 研究规范
 
@@ -37,6 +49,6 @@ v0.2 不要求所有文章都变长。研究型证明、参考笔记、教学讲
 	python scripts/lint_math.py assets/obsidian/Specimen-zh.md assets/obsidian/Specimen-en.md assets/latex/main-zh.tex assets/latex/main-en.tex
 ```
 
-12 项脚本测试检查有限语法。评估技能时，另用[数学语义](tests/regression.md)、[表达与修订](tests/exposition-regression.md)和 [13 项讲义案例](tests/lecture-regression.md)核读实际输出。
+脚本测试覆盖有限语法和按标题取用资料。评估技能时，另用[数学语义](tests/regression.md)、[表达与修订](tests/exposition-regression.md)和 [13 项讲义案例](tests/lecture-regression.md)核读实际输出。
 
 本仓库未另行指定开放源代码许可证；公开可读不代表此次维护代作者授予新的许可。

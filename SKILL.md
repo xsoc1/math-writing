@@ -1,49 +1,32 @@
 ---
 name: math-writing
-description: Answer math questions; write, edit, translate or review solutions, proofs, research results, surveys, lectures and notes in Chinese or English (chat, LaTeX/PDF, Obsidian); create structured notes only on explicit request; distill math writing techniques.
+description: Explain, write, edit, translate or review mathematics in Chinese or English. Covers proofs, lectures, research writing, Obsidian, LaTeX and learning from exemplars.
 metadata:
-  version: "0.3.0-candidate.13"
+  version: "0.3.0-candidate.14"
   language: "zh-en"
   evidence-status: "candidate-exposition-evaluation"
 ---
 
 # 数学写作
 
-**所有任务都遵循同一套数学语言规范。** 从一句短答到完整讲义，写作、解题、翻译、审阅和修订都要用自然、准确的语言说清对象、条件和结论。按读者和载体调整详略与格式，保留推理依据，核对术语含义与量词顺序。通俗解释也要分清直觉与证明。
-
-默认中文，沿用项目、原稿与指定教材的记号和约定。短答、单步审阅、局部改字通常只需本页，其他资料按需读取。
+**所有任务用同一套数学语言。** 默认中文，沿用原稿、项目和指定教材的记号。写清对象、条件与结论；符号初现交代含义和所属空间，映射写明定义域、陪域与作用。按量词说明选择次序、依赖和一致性。关键等式、估计、换序与极限须可核对。精简重复，不省条件。交付前通读改动范围，核对上述各项与原题。
 
 ## 表达方式
 
-- **解释**先用常用词讲清结论或直觉，追问再深入。**解题**先给能写在纸上的标准解答，再解析关键一步。用户已有做法，先看决定成败的那一步，沿原路线处理。只要证明就只写证明。
-- **审阅**指出具体位置、理由及影响，不代改。**修订**只动指定范围和直接依赖；全文排查才通查同类问题并在授权内统一修正。排版润色保留内容，同路简化只删重复；换证法或改变假设、结论须另获同意。
-- **仅当用户明确要求制作或续编「结构化笔记」**（如“把定义、定理各自成篇并互链”）时读[结构化笔记](references/structured-notes.md)。普通笔记、讲义、整理目录或局部修订不自动分篇。
-- **写讲义、编自学材料或补跳步**时读[入门讲义](references/intro-lecture.md)，区分先修与运算熟练度，展开难点。常规知识点用一个代表例，不透露相邻自测题答案。
-- **翻译**按[双语约定](references/bilingual.md)重组句子，逐项核对数学含义与证据状态。
+简答、普通解题、单步审阅和局部改字通常只读本页。解释从直观入手，按要求深入；解题先给纸上能写的标准解答，再解析。用户已有做法先看关键一步。只要证明就直接给完整证明，中文用 **证明：**。聊天用可渲染的 LaTeX，不用 Unicode 拼公式。
 
-## 数学正文
+审阅只指出具体问题、依据和影响。修订保留原意与正确路线，只改指定范围及直接依赖；全文排查要统一处理同类问题。换路线或改变假设、结论须另获同意。
 
-按教材写，短证明直接论证。正文各节和承担不同任务的证明小节编号，标题点出结果。**每节首句写明对象、条件和结论。** 以定理或引理为目标的节直接用陈述开篇，预备定义放在前面，实现目标的构造放进证明。并列性质用（i）、（ii）、（iii）。
+## 按需读取
 
-定理、定义、引理各用独立编号块。定义先于首次使用；引理写清输入、输出与符号，已有定义直接引用。中文用 **证明：**，正文给完整证明。仅在明确要求时于定理后另附简证，用引理串起从假设到结论的每一步。
+按交付物只取相关小节，任务交叉时组合，不沿链接通读。可直接读原文，或在技能根目录运行 `python scripts/read_section.py "references/exposition.md#算子构造"`。
 
-定记号前查全文重名，初现写明对象与所属空间。映射给出定义域、陪域和作用公式。构造先定目标性质，再按量词顺序说明选择依据、依赖和一致性，证明存在及良定义。关键等式、估计、换序和取极限写到可核对；精简重复计算，保留条件。
+- 分节成文、编排定义或引理时读[数学正文](references/exposition.md#数学正文)；同构搬运、直和或极限空间再读[算子构造](references/exposition.md#算子构造)。分支约定查[相应专题](references/branches.md)。
+- 教学讲义或补先修读[入门讲义](references/intro-lecture.md)；翻译读[双语约定](references/bilingual.md)。
+- **仅明确要求制作、续编结构化笔记或逐条分篇互链**时读[结构化笔记](references/structured-notes.md)。整理目录、单篇讲义、只调排版不触发分篇。
+- 撰写或实质审阅研究成果、综述时，在[研究规范](references/research-standards.md)中按需选“命题与证明”“计算与反例”“复核与引文附录”或“项目总览与综述”。协作交接才读“协作与版本”。普通作业、探索和局部修辞不套研究流程。
+- 文件按[排版规范](references/typesetting.md)选载体，Obsidian 看[数学引用的超链接](references/typesetting.md#数学引用的超链接)，PDF 看[书签与交叉链接](references/typesetting.md#pdf-书签与交叉链接)。核验公式、编号和跳转。模板与编译查[工具说明](references/tools.md)；从新书提炼写法查[蒸馏方法](references/distillation.md)，追溯依据查[来源记录](references/provenance.md)。
 
-搬运算子、取直和或构造极限空间时读[算子构造](references/exposition.md#算子构造)，写明识别映射与误差，沿嵌入精确相等才称延拓。特殊约定查[对应分支](references/branches.md)。引用外部定理核实版本与定理号或页节，能定位就附链接，就地说明假设怎样满足。
+## 正文与交付说明
 
-## 研究规范
-
-写作、修订或审阅**研究成果和综述**时，按需查[研究规范与例稿](references/research-standards.md)。先完整陈述命题，再依次论证；区分直接前提、计算用途与尚缺步骤。复核只覆盖相应版本和范围，外引与公理附原文依据。探索中的猜想、短答和课程作业不套用研究交付流程；只审阅时不改稿。
-
-## 成稿与复核
-
-从头核读交付范围：初现的术语有定义，类型与复合成立，选择顺序符合量词，每节推出开头的结论。对照原稿核实保留项。聊天用客户端可渲染的 LaTeX，不用 Unicode 拼公式。文件核对公式、编号与落点：
-
-- **Obsidian** 用编号标题及 `$...$`、`$$...$$`，清掉大段空行。按[超链接规范](references/typesetting.md#数学引用的超链接)在使用处将引用文字链接到依据，改号后查入链。看阅读视图与实时预览，点验新增和改动链接。
-- **LaTeX** 沿用模板、语义环境与标签，独立公式不用 `$$`。交付 PDF 时编译至引用稳定，查日志和渲染页，核对[书签层级与交叉链接](references/typesetting.md#pdf-书签与交叉链接)。双格式逐项比对命题、公式、图表与引用。
-
-### 正文与交付说明
-
-条件、反例和真实缺口留在相应推导旁；区分猜想、计算观察与证明，删去“不能宣称”“不能等同于”式自评。有实质编校事项、指定声明或约定的验证记录才随稿另交 `<文稿名>_交付说明.md`，多格式共用，交付时链接两者。只报告实际核验范围，缺件直接说明。
-
-工具、模板或乱码查[工具说明](references/tools.md)；从新书提炼写法用[蒸馏方法](references/distillation.md)，核查技能依据见[来源记录](references/provenance.md)。
+正文保留数学条件、反例和真实缺口，分清猜想、计算观察与证明，删去“不能宣称”“不能等同于”式自评。有实质编校事项、指定声明或约定的验证记录时，另交一份 `<文稿名>_交付说明.md`，各格式共用并链接正文和说明。只报告实际核验范围。
