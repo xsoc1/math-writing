@@ -1,54 +1,92 @@
 # math-writing
 
-用 `$math-writing` 解题、写作、修订、翻译或审阅中英文数学。候选版 `0.3.0-candidate.14` 的[技能入口](SKILL.md)统一所有任务的数学语言要求。简答和局部改字通常只需入口；研究稿、讲义、翻译及排版再选相应小节。需要交接时随稿另附[交付说明](SKILL.md#正文与交付说明)。
+在 Codex 中用 `$math-writing` 解题、审阅证明、撰写讲义和研究稿，或翻译中英文数学文本。可以直接在对话里回答，也可以交付 Obsidian 笔记、LaTeX 源码或 PDF。
 
-示例：[幂函数列的收敛](examples-output/分件交付/幂函数列的收敛.md) · [供排印者使用的交付说明](examples-output/分件交付/幂函数列的收敛_交付说明.md)。
+[安装](#安装) · [使用示例](#使用示例) · [按任务加载的规范](#按任务加载的规范) · [变更记录](CHANGELOG.md)
 
-## 入口
+## 安装
 
-直接说需求即可，例如：“`$math-writing` 只看这段推导能否推出一致收敛，保留原稿。”也可选用[通用任务](prompts/START.md)、[重编讲义](prompts/LECTURE.md)或[从新书提炼写法](prompts/EXTEND.md)的示例提示。
+**推荐直接把这段话发给 Codex：**
 
-要按概念查阅时，可以说：“`$math-writing` 把这一章做成[结构化笔记](references/structured-notes.md)，保留原讲义。”只有明确要求这种分篇形式，才按定义、定理分别成篇。制作或续编时主动查其他课程，只在确有数学依赖的地方双向链接。“整理成一篇 Obsidian 讲义”仍交付一篇。数学知识图谱只收结构化条目，讲义从完整仓库图谱查阅。
-
-完整目录用于安装，无需把所有参考资料贴进对话。早期安装与发布经过见 [v0.2 部署记录](validation/DEPLOYMENT.md)。
-
-## 只读取用得上的一节
-
-其他工作流可以直接引用对应标题。需要把一节取成文本时，在技能根目录运行下面任意一条命令：
-
-```sh
-python scripts/read_section.py "references/research-standards.md#复核与引文附录"
-python scripts/read_section.py "references/structured-notes.md#阅读站归类"
-python scripts/read_section.py "references/typesetting.md#数学引用的超链接"
+```text
+请从 https://github.com/xsoc1/math-writing 的默认分支安装 math-writing。
+仓库根目录就是技能目录。已有安装时，先把旧版备份到技能目录外。
+按原目录结构将 manifest.txt 和清单列出的文件复制到 ~/.agents/skills/math-writing/。
+完成后检查 Codex 能否识别 math-writing。
 ```
 
-输出保留该节的原文、例子和下级标题，到下一处同级或上级标题为止。标题缺失或重复时会报错。选取一个小节不会自动启用其余流程，也不改变审阅、改稿或发布权限。
+**手动安装**：
 
-## 研究规范
+1. [下载 ZIP](https://github.com/xsoc1/math-writing/archive/refs/heads/codex/initial.zip) 并解压，打开含有 `SKILL.md` 的那一层。
+2. 创建 `~/.agents/skills/math-writing/`。如果目录已存在，先把旧版备份到技能目录外。把解压出的文件和子目录复制进去，保留子目录里的隐藏文件，跳过根目录的 `AGENTS.md`、`.gitattributes` 和 `.gitignore`。可对照[文件清单](manifest.txt)检查是否有遗漏。
+3. 确认入口是 `~/.agents/skills/math-writing/SKILL.md`，中间没有多套一层解压目录。Windows 下对应 `%USERPROFILE%\.agents\skills\math-writing\SKILL.md`。
 
-[从命题到复核附录](references/research-standards.md)配有一组试函数例稿：怎样给出一个上界，怎样用反例排除最优性。可直接说：“用 $math-writing 审阅这份研究稿。核对它证明的是否是题中命题，指出哪些计算还不足以支持结论，保留原稿。”
+只给一个项目使用时，把安装位置改为项目根目录下的 `.agents/skills/math-writing/`，两种位置选一处即可。
 
-## 早期版本与来源
+**确认安装**：在 Codex CLI 或 IDE 扩展里输入 `$`，选择 `math-writing`。也可以用 `/skills` 查看列表。找不到时先检查入口路径，再重启 Codex。参见 [OpenAI 技能说明](https://learn.chatgpt.com/docs/build-skills)。
 
-v0.2 不要求所有文章都变长。研究型证明、参考笔记、教学讲义应采用不同解释程度。入门模式重点是定义和证明依赖闭合、新运算能够复现，以及根据先修知识和运算熟练度分别选择展开量。
+## 使用示例
 
-现行写作骨架见 `assets/obsidian/Note-zh.md` 和 `assets/latex/template-zh.tex` 及对应英文版。六类短文样张和随包 PDF 是 v0.1 的历史示例；验证记录在 `validation/history-v0.1/`，v0.2 报告见 `validation/REPORT.md`，候选版沿革见[来源记录](references/provenance.md)。本包不分发用户的原书或字体。
+在 `$math-writing` 后面直接写任务。例如：
 
-原包说明提到的完整李代数讲义不在此仓库中；相关既往报告保留为供稿记录，本次没有重新核读或认证该讲义。
-
-## Codex 使用
-
-将本仓库的技能目录放在用户技能目录 `~/.agents/skills/math-writing`，然后通过 `$math-writing` 调用；保留全部参考文件，而不只复制 SKILL.md。已有安装时先备份，再更新文件，避免覆盖其他技能或已有应用设置。发现位置与更新行为见 [OpenAI 官方技能说明](https://learn.chatgpt.com/docs/build-skills)。
-
-公开仓库地址为 [xsoc1/math-writing](https://github.com/xsoc1/math-writing)。Git 版本管理保留 v0.1 基线与 v0.2 更新，安装副本不包含 .git。
-
-## 检查与证据
-
-```sh
-	python -m unittest discover -s tests -v
-	python scripts/lint_math.py assets/obsidian/Specimen-zh.md assets/obsidian/Specimen-en.md assets/latex/main-zh.tex assets/latex/main-en.tex
+```text
+$math-writing 判断函数列 f_n(x) = x^n 在 [0,1) 上是否一致收敛。
+先给能写在纸上的标准解答，再解释为什么逐点收敛还不够。
 ```
 
-脚本测试覆盖有限语法和按标题取用资料。评估技能时，另用[数学语义](tests/regression.md)、[表达与修订](tests/exposition-regression.md)和 [13 项讲义案例](tests/lecture-regression.md)核读实际输出。
+**结论：逐点收敛到零，但不一致收敛。** 对每个固定的 $x\in[0,1)$，都有 $x^n\to 0$。但无论 $n$ 多大，都能取 $x_n=2^{-1/n}$，使 $f_n(x_n)=1/2$。因此找不到一个起始下标，使此后每一项在整个区间上都小于 $1/2$。
 
-本仓库未另行指定开放源代码许可证；公开可读不代表此次维护代作者授予新的许可。
+[示例正文](examples-output/分件交付/幂函数列的收敛.md)还说明了把区间缩短到 $[0,a]$（$0<a<1$）后结论为何不同。数表校对另见[交付说明](examples-output/分件交付/幂函数列的收敛_交付说明.md)。
+
+处理已有材料时，附上原稿或指明文件，再说清**改到哪里、保留什么、交付什么**。下面的要求都可以直接接在 `$math-writing` 后面：
+
+- **只审阅**：检查引理 2 的证明。如果有跳步，指出第一处并说明缺少的依据。不要改原稿。
+- **局部修订**：只改第三节。沿用原证明路线，补齐交换极限与积分的理由，保留定理编号。
+- **单篇讲义**：把这一章写成一篇 Obsidian 讲义。读者学过线性代数，第一次出现商空间时请给一个具体例子。
+- **分篇互链**：把这一章做成结构化笔记，保留原讲义。定义和定理分别成篇，在证明用到它们的地方建立双向链接。
+
+只有明确要求制作、续编结构化笔记或逐条分篇互链，才会拆分文件。更多提示示例：[通用任务](prompts/START.md) · [重编讲义](prompts/LECTURE.md) · [从新书提炼写法](prompts/EXTEND.md)。
+
+## 按任务加载的规范
+
+所有任务都沿用[技能入口](SKILL.md)中的数学语言要求。短答通常只读入口，不必手动指定参考文件。例如，给论文改一处标点只需局部编辑；把中文研究稿译成英文并审查证明，则同时用到双语约定和研究规范。
+
+| 任务 | 按需读取的规范 |
+| --- | --- |
+| 解释、解题、单步审阅 | [表达方式](SKILL.md#表达方式)：先讲直觉、给标准解答，或定位原证明中的关键一步。 |
+| 写证明、组织长文 | [数学正文](references/exposition.md#数学正文)：安排定义、引理与证明。按主题查[分支约定](references/branches.md)，涉及同构、直和或极限空间时再读[算子构造](references/exposition.md#算子构造)。 |
+| 编写自学讲义 | [入门讲义](references/intro-lecture.md)：按先修知识和运算熟练度决定哪些步骤要展开。 |
+| 制作结构化笔记 | [分篇与互链](references/structured-notes.md)：主动查其他课程，只链接实际用到的依据。涉及 `math-notes` 时再查[阅读站归类](references/structured-notes.md#阅读站归类)。 |
+| 中英翻译 | [双语约定](references/bilingual.md)：保留量词、符号、假设和结论强度。 |
+| 研究证明、计算与反例 | [命题与证明](references/research-standards.md#命题与证明) · [计算与反例](references/research-standards.md#计算与反例)：区分计算结果与待证结论。例如，代入可行的试函数给出下确界的上界，证明最优性还需相应的下界。 |
+| 写综述 | [项目总览与综述](references/research-standards.md#项目总览与综述)：从主问题追到关键归约、已证结论和未解步骤。 |
+| 复核与交接 | [复核与引文附录](references/research-standards.md#复核与引文附录)：说明核对的是哪一版、哪些步骤。交接成果时再查[协作与版本](references/research-standards.md#协作与版本)。 |
+| Obsidian 或 LaTeX/PDF 排版 | [数学引用的超链接](references/typesetting.md#数学引用的超链接) · [PDF 书签与交叉链接](references/typesetting.md#pdf-书签与交叉链接)：让读者从推理处直接跳到依据。 |
+| 从教材提炼写法 | [蒸馏方法](references/distillation.md)：找出一种写法何时有效、何时失效，再用新题材试写。 |
+
+## 模板与工具
+
+- Obsidian：[中文模板](assets/obsidian/Note-zh.md) · [英文模板](assets/obsidian/Note-en.md)
+- LaTeX：[中文模板](assets/latex/template-zh.tex) · [英文模板](assets/latex/template-en.tex) · [工具与编译说明](references/tools.md)
+
+日常调用只需给出任务。要在其他工作流中单独取出一节，可在技能根目录用 Python 3 运行：
+
+```sh
+python3 scripts/read_section.py "references/research-standards.md#复核与引文附录"
+```
+
+Windows 上可将 `python3` 换成 `py -3`。输出包含所选小节及其下级标题；标题缺失或重名时会报错。
+
+<details>
+<summary>维护者：检查脚本与样张</summary>
+
+```sh
+python3 -m unittest discover -s tests -v
+python3 scripts/lint_math.py assets/obsidian/Specimen-zh.md assets/obsidian/Specimen-en.md assets/latex/main-zh.tex assets/latex/main-en.tex
+```
+
+脚本检查有限语法和按节读取功能。核读实际输出时，按任务选用[数学语义](tests/regression.md)、[表达与修订](tests/exposition-regression.md)或[讲义案例](tests/lecture-regression.md)。
+
+</details>
+
+本仓库未指定开源许可证。
