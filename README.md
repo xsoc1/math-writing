@@ -36,16 +36,18 @@ $math-writing 判断函数列 f_n(x) = x^n 在 [0,1) 上是否一致收敛。
 
 **结论：逐点收敛到零，但不一致收敛。** 对每个固定的 $x\in[0,1)$，都有 $x^n\to 0$。但无论 $n$ 多大，都能取 $x_n=2^{-1/n}$，使 $f_n(x_n)=1/2$。因此找不到一个起始下标，使此后每一项在整个区间上都小于 $1/2$。
 
-[示例正文](examples-output/分件交付/幂函数列的收敛.md)还说明了把区间缩短到 $[0,a]$（$0<a<1$）后结论为何不同。数表校对另见[交付说明](examples-output/分件交付/幂函数列的收敛_交付说明.md)。
+[示例正文](examples-output/分件交付/幂函数列的收敛.md)还给出了对照：若 $0 \lt a \lt 1$，则函数列在 $[0,a]$ 上一致收敛到零。数表校对另见[交付说明](examples-output/分件交付/幂函数列的收敛_交付说明.md)。
 
-处理已有材料时，附上原稿或指明文件，再说清**改到哪里、保留什么、交付什么**。下面的要求都可以直接接在 `$math-writing` 后面：
+处理已有材料时，附上原稿或指明文件，再说清**改到哪里、保留什么、交付什么**。例如：
 
 - **只审阅**：检查引理 2 的证明。如果有跳步，指出第一处并说明缺少的依据。不要改原稿。
 - **局部修订**：只改第三节。沿用原证明路线，补齐交换极限与积分的理由，保留定理编号。
 - **单篇讲义**：把这一章写成一篇 Obsidian 讲义。读者学过线性代数，第一次出现商空间时请给一个具体例子。
 - **分篇互链**：把这一章做成结构化笔记，保留原讲义。定义和定理分别成篇，在证明用到它们的地方建立双向链接。
 
-只有明确要求制作、续编结构化笔记或逐条分篇互链，才会拆分文件。更多提示示例：[通用任务](prompts/START.md) · [重编讲义](prompts/LECTURE.md) · [从新书提炼写法](prompts/EXTEND.md)。
+只有明确要求制作、续编结构化笔记或逐条分篇互链，才会拆分文件。
+
+更多提示示例：[通用任务](prompts/START.md) · [重编讲义](prompts/LECTURE.md) · [从新书提炼写法](prompts/EXTEND.md)。
 
 ## 按任务加载的规范
 
@@ -53,16 +55,16 @@ $math-writing 判断函数列 f_n(x) = x^n 在 [0,1) 上是否一致收敛。
 
 | 任务 | 按需读取的规范 |
 | --- | --- |
-| 解释、解题、单步审阅 | [表达方式](SKILL.md#表达方式)：先讲直觉、给标准解答，或定位原证明中的关键一步。 |
-| 写证明、组织长文 | [数学正文](references/exposition.md#数学正文)：安排定义、引理与证明。按主题查[分支约定](references/branches.md)，涉及同构、直和或极限空间时再读[算子构造](references/exposition.md#算子构造)。 |
-| 编写自学讲义 | [入门讲义](references/intro-lecture.md)：按先修知识和运算熟练度决定哪些步骤要展开。 |
-| 制作结构化笔记 | [分篇与互链](references/structured-notes.md)：主动查其他课程，只链接实际用到的依据。涉及 `math-notes` 时再查[阅读站归类](references/structured-notes.md#阅读站归类)。 |
+| 简答与解题 | [表达方式](SKILL.md#表达方式)：解释先讲直觉，解题先给标准解答。审阅单步推理时，指出依据是否充分。 |
+| 证明写作 | [数学正文](references/exposition.md#数学正文)：安排定义、引理与证明。按主题查[分支约定](references/branches.md)，涉及同构、直和或极限空间时再读[算子构造](references/exposition.md#算子构造)。 |
+| 自学讲义 | [入门讲义](references/intro-lecture.md)：按先修知识和运算熟练度决定哪些步骤要展开。 |
+| 结构化笔记 | [分篇与互链](references/structured-notes.md)：主动查其他课程，只链接实际用到的依据。涉及 `math-notes` 时再查[阅读站归类](references/structured-notes.md#阅读站归类)。 |
 | 中英翻译 | [双语约定](references/bilingual.md)：保留量词、符号、假设和结论强度。 |
-| 研究证明、计算与反例 | [命题与证明](references/research-standards.md#命题与证明) · [计算与反例](references/research-standards.md#计算与反例)：区分计算结果与待证结论。例如，代入可行的试函数给出下确界的上界，证明最优性还需相应的下界。 |
-| 写综述 | [项目总览与综述](references/research-standards.md#项目总览与综述)：从主问题追到关键归约、已证结论和未解步骤。 |
+| 研究论证 | [命题与证明](references/research-standards.md#命题与证明) · [计算与反例](references/research-standards.md#计算与反例)：例如，求最小值时，代入可行的试函数能给出上界，证明最优性还需给出相同的下界。 |
+| 研究综述 | [项目总览与综述](references/research-standards.md#项目总览与综述)：从主问题追到关键归约、已证结论和未解步骤。 |
 | 复核与交接 | [复核与引文附录](references/research-standards.md#复核与引文附录)：说明核对的是哪一版、哪些步骤。交接成果时再查[协作与版本](references/research-standards.md#协作与版本)。 |
-| Obsidian 或 LaTeX/PDF 排版 | [数学引用的超链接](references/typesetting.md#数学引用的超链接) · [PDF 书签与交叉链接](references/typesetting.md#pdf-书签与交叉链接)：让读者从推理处直接跳到依据。 |
-| 从教材提炼写法 | [蒸馏方法](references/distillation.md)：找出一种写法何时有效、何时失效，再用新题材试写。 |
+| 排版与引用 | 在 Obsidian 中用[标题或块链接](references/typesetting.md#数学引用的超链接)，在 LaTeX 中设置 [PDF 书签与交叉链接](references/typesetting.md#pdf-书签与交叉链接)，让读者直接跳到依据。 |
+| 提炼写法 | [蒸馏方法](references/distillation.md)：找出一种写法何时有效、何时失效，再用新题材试写。 |
 
 ## 模板与工具
 
