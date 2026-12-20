@@ -92,4 +92,4 @@ python3 scripts/lint_math.py assets/obsidian/Specimen-zh.md assets/obsidian/Spec
 
 </details>
 
-本仓库未指定开源许可证。
+本仓库中由 xsoc1 持有版权的原创内容采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。第三方内容及依赖仍适用其各自的许可；引用不构成再授权。
