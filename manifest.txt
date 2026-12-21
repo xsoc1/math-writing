@@ -1,4 +1,5 @@
 CHANGELOG.md
+LICENSE
 README.md
 SKILL.md
 assets/diagrams/quotient.pdf

@@ -58,7 +58,7 @@ $math-writing 判断函数列 f_n(x) = x^n 在 [0,1) 上是否一致收敛。
 | 简答与解题 | [表达方式](SKILL.md#表达方式)：解释先讲直觉，解题先给标准解答。审阅单步推理时，指出依据是否充分。 |
 | 证明写作 | [数学正文](references/exposition.md#数学正文)：编排定义、引理和证明。按需查[分支约定](references/branches.md)或[算子构造](references/exposition.md#算子构造)。 |
 | 自学讲义 | [入门讲义](references/intro-lecture.md)：按先修知识和运算熟练度决定哪些步骤要展开。 |
-| 结构化笔记 | [分篇与互链](references/structured-notes.md)：主动查其他课程，只链接实际用到的依据。涉及 `math-notes` 时再查[阅读站归类](references/structured-notes.md#阅读站归类)。 |
+| 结构化笔记 | [分篇与互链](references/structured-notes.md)：主动查跨课引用，区分证明依据和例题等正文链接。涉及 `math-notes` 时再查[阅读站归类](references/structured-notes.md#阅读站归类)和[推导连线](references/structured-notes.md#证明与推导的连线)。 |
 | 中英翻译 | [双语约定](references/bilingual.md)：保留量词、符号、假设和结论强度。 |
 | 研究论证 | [命题与证明](references/research-standards.md#命题与证明) · [计算与反例](references/research-standards.md#计算与反例)：区分用试函数估计上界和证明它取得最小值。 |
 | 研究综述 | [项目总览与综述](references/research-standards.md#项目总览与综述)：从主问题追到关键归约、已证结论和未解步骤。 |

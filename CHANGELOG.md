@@ -2,6 +2,11 @@
 
 [安装与使用](README.md) · [写作规范的来源](references/provenance.md)
 
+## 0.3.0-candidate.15 · 2026-12-21
+
+- [结构化笔记](references/structured-notes.md)区分正文互引与论证依据。补入定义后的推导、多种证法、对照引用和回查原段的核对方法。
+- [阅读站归类](references/structured-notes.md#阅读站归类)说明何时使用隐形注释。常规证明不需要逐条标注，例题、反例和几何解释中的链接仍供阅读。
+
 ## 0.3.0-candidate.14 · 2026-12-19
 
 - [技能入口](SKILL.md)保留共同的数学语言要求和任务边界，正文组织及排版细节移入相应参考文件。新增 [read_section.py](scripts/read_section.py)，可按标题单独读取一节。
