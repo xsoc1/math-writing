@@ -2,6 +2,10 @@
 
 [安装与使用](README.md) · [写作规范的来源](references/provenance.md)
 
+## 0.3.0-candidate.16 · 2026-12-22
+
+- [结构化笔记](references/structured-notes.md)把陈述必需的定义纳入知识图谱。同一项在证明中也用到时，优先定位证明。补充前瞻、附带性质和双向引用的辨别方法。
+
 ## 0.3.0-candidate.15 · 2026-12-21
 
 - [结构化笔记](references/structured-notes.md)区分正文互引与论证依据。补入定义后的推导、多种证法、对照引用和回查原段的核对方法。

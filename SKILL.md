@@ -2,7 +2,7 @@
 name: math-writing
 description: Explain, write, edit, translate or review mathematics in Chinese or English. Covers proofs, lectures, research writing, Obsidian, LaTeX and learning from exemplars.
 metadata:
-  version: "0.3.0-candidate.15"
+  version: "0.3.0-candidate.16"
   language: "zh-en"
   evidence-status: "candidate-exposition-evaluation"
 ---
